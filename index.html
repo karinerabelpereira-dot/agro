@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte e Futuro Sustentável</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0c1a12;
+    color:white;
+}
+
+/* TOPO */
+header{
+    height:95vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,70,0,0.6)),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:3.2rem;
+    color:#7CFF7C;
+}
+
+header p{
+    max-width:800px;
+    font-size:1.2rem;
+}
+
+/* SEÇÕES */
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+h2{
+    color:#7CFF7C;
+    border-left:5px solid #7CFF7C;
+    padding-left:10px;
+}
+
+/* IMAGENS */
+img{
+    width:100%;
+    max-width:750px;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+}
+
+/* CARD */
+.card{
+    background:#14261b;
+    padding:20px;
+    border-radius:10px;
+}
+
+/* QUIZ */
+.quiz button{
+    display:block;
+    margin:10px 0;
+    padding:12px;
+    width:100%;
+    background:#2ecc71;
+    border:none;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.quiz button:hover{
+    background:#27ae60;
+}
+
+#nota{
+    margin-top:15px;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:black;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<h1>🌱 Agro Forte e Futuro Sustentável</h1>
+<p>
+O agro é essencial para alimentar o mundo, mas precisa de equilíbrio entre produção e meio ambiente.
+</p>
+</div>
+</header>
+
+<section>
+<h2>🌾 Agricultura no Paraná</h2>
+<p>
+O Paraná é um dos maiores produtores de soja, milho e trigo do Brasil.
+Essas culturas são fundamentais para alimentação e exportação.
+</p>
+
+<img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&w=1200&q=80">
+</section>
+
+<section>
+<h2>🚜 Tecnologia no campo</h2>
+<p>
+O agronegócio moderno usa drones, GPS e sensores para aumentar a produção
+e reduzir impactos ambientais.
+</p>
+
+<div class="card">
+A tecnologia ajuda o agricultor a plantar, monitorar e colher com mais precisão.
+</div>
+
+<img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1200&q=80">
+</section>
+
+<section>
+<h2>🌎 Meio ambiente e impactos</h2>
+<p>
+O desmatamento e a poluição afetam o solo, a água e o clima.
+Por isso, práticas sustentáveis são essenciais para o futuro.
+</p>
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80">
+</section>
+
+<section>
+<h2>🌱 Produção e economia</h2>
+<p>
+A agricultura movimenta a economia do Paraná e do Brasil,
+gerando alimentos como pão, carne, leite, óleo e grãos.
+</p>
+
+<img src="https://images.unsplash.com/photo-1604908177522-0403e4a2a8f3?auto=format&fit=crop&w=1200&q=80">
+</section>
+
+<section>
+<h2>🏛 FAEP</h2>
+<p>
+A FAEP representa os produtores rurais, oferecendo apoio técnico,
+educação e defesa do agronegócio paranaense.
+</p>
+</section>
+
+<section class="quiz">
+<h2>❓ Quiz final</h2>
+
+<p>1. Principal cultura do Paraná?</p>
+<button onclick="resposta(true,this)">Soja</button>
+<button onclick="resposta(false,this)">Uva do deserto</button>
+
+<p>2. O que ajuda o agro moderno?</p>
+<button onclick="resposta(true,this)">Tecnologia</button>
+<button onclick="resposta(false,this)">Sorte</button>
+
+<p>3. O que prejudica o meio ambiente?</p>
+<button onclick="resposta(true,this)">Desmatamento</button>
+<button onclick="resposta(false,this)">Reflorestamento</button>
+
+<p id="nota"></p>
+</section>
+
+<footer>
+🌱 Agro Forte e Futuro Sustentável
+</footer>
+
+<script>
+let pontos=0;
+
+function resposta(correto,btn){
+    if(correto){
+        pontos++;
+        btn.style.background="green";
+    }else{
+        btn.style.background="red";
+    }
+
+    document.getElementById("nota").innerHTML =
+    "Nota atual: " + pontos + " / 3";
+}
+</script>
+
+</body>
+</html>
